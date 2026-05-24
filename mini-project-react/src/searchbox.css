@@ -1,0 +1,11 @@
+.searchbox{
+    text-align: center;
+
+}
+.infobox{
+    text-align: center;
+}
+.card_container{
+   display: flex;
+   justify-content: center;
+}
